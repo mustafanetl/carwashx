@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+carwashx.db
+*.sqlite3
+.GitHubToken
